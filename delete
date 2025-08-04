@@ -1,0 +1,3 @@
+#!/bin/bash
+echo "uninstall com.example.pokedex"
+adb uninstall com.example.pokedex
